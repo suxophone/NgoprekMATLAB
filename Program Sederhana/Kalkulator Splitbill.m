@@ -1,4 +1,4 @@
-% Program Menghitung Tagihan Patungan
+% Program Menghitung Tagihan Patungan untuk n Orang
 % 6 Desember 2026
 % M Kalif R
 
