@@ -7,6 +7,7 @@ Repo ini berisi perjalanan hidup saya selama mempelajari MATLAB, akan terus dipe
 ```
 NgoprekMATLAB/
 ├── Program Sederhana # Program Sederhana
+├── LICENSE
 └── README.md
 ```
 
